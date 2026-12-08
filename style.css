@@ -1,0 +1,56 @@
+:root {
+  --bg: #f6f1e7;
+  --paper: #fffdf8;
+  --ink: #2a1a10;
+  --muted: #6b5a4c;
+  --line: #e3d7c3;
+  --red: #b8322a;
+  --blue: #1f5fa8;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC",
+    "Noto Sans KR", "Noto Sans JP", "Noto Sans SC", "Segoe UI", Roboto, sans-serif;
+  line-height: 1.7;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 64px; }
+header.site { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+header.site a.home { color: var(--ink); text-decoration: none; font-weight: 700; letter-spacing: 0.01em; }
+header.site a.home .k { color: var(--red); }
+header.site a.home .t { color: var(--blue); }
+nav.lang { display: flex; flex-wrap: wrap; gap: 6px; }
+nav.lang button {
+  font: inherit; font-size: 14px; padding: 4px 12px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--paper); color: var(--muted);
+}
+nav.lang button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+main {
+  background: var(--paper); border: 1px solid var(--line); border-radius: 14px;
+  padding: 28px 26px; box-shadow: 0 1px 0 rgba(42, 26, 16, 0.04);
+}
+h1 { font-size: 1.55rem; line-height: 1.35; margin: 0 0 6px; }
+.meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 22px; }
+h2 { font-size: 1.08rem; margin: 26px 0 6px; padding-top: 14px; border-top: 1px solid var(--line); }
+h2:first-of-type { border-top: 0; padding-top: 0; }
+p, li { font-size: 1rem; }
+ul { padding-left: 1.2em; margin: 6px 0; }
+a { color: var(--blue); }
+.mail { font-weight: 600; word-break: break-all; }
+.cards { display: grid; gap: 12px; margin-top: 8px; }
+.cards a {
+  display: block; padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px;
+  text-decoration: none; color: var(--ink); background: var(--bg);
+}
+.cards a strong { display: block; font-size: 1.05rem; }
+.cards a span { color: var(--muted); font-size: 0.93rem; }
+footer { color: var(--muted); font-size: 0.85rem; text-align: center; margin-top: 22px; }
+[data-lang] { display: none; }
+[data-lang].on { display: block; }
+@media (max-width: 520px) {
+  main { padding: 22px 18px; }
+  h1 { font-size: 1.35rem; }
+}
